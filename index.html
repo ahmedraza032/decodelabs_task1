@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ahmed Raza — Full Stack Developer based in Hyderabad, Pakistan, building responsive and accessible web experiences with HTML5, CSS3, and JavaScript."
+    />
+    <title>Ahmed Raza | Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Skip to main content for screen readers / keyboard users -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ========== HEADER & NAV ========== -->
+    <header class="site-header" role="banner">
+      <nav class="nav-container" aria-label="Main navigation">
+        <a href="#hero" class="nav-logo" aria-label="Home — Ahmed Raza">
+          <span class="logo-icon" aria-hidden="true">&lt;/&gt;</span>
+          <span class="logo-text">Ahmed<span class="accent">Raza</span></span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="navMenu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+
+        <ul class="nav-menu" id="navMenu" role="list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main id="main-content">
+      <!-- HERO -->
+      <section id="hero" class="hero-section" aria-label="Introduction">
+        <div class="hero-content">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">Ahmed Raza</h1>
+          <h2 class="hero-title">Frontend &amp; Full Stack Developer</h2>
+          <p class="hero-description">
+            I design and build polished digital experiences with clear
+            structure, strong visuals, and practical JavaScript. My focus is on
+            fast, accessible interfaces that feel reliable on every screen.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card floating">
+            <div class="hero-card-header">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="hero-card-code">
+              <span class="code-line"
+                ><span class="code-keyword">const</span>
+                <span class="code-var">developer</span> =
+                <span class="code-bracket">{</span></span
+              >
+              <span class="code-line indent"
+                ><span class="code-key">name</span>:
+                <span class="code-string">"Ahmed Raza"</span>,</span
+              >
+              <span class="code-line indent"
+                ><span class="code-key">role</span>:
+                <span class="code-string">"Full Stack Dev"</span>,</span
+              >
+              <span class="code-line indent"
+                ><span class="code-key">stack</span>:
+                <span class="code-bracket">[</span
+                ><span class="code-string">"HTML"</span>,
+                <span class="code-string">"CSS"</span>,
+                <span class="code-string">"JS"</span
+                ><span class="code-bracket">]</span>,</span
+              >
+              <span class="code-line indent"
+                ><span class="code-key">status</span>:
+                <span class="code-string">"building 🚀"</span></span
+              >
+              <span class="code-line"><span class="code-bracket">}</span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="about-section" aria-labelledby="about-heading">
+        <div class="section-container">
+          <header class="section-header">
+            <h2 id="about-heading" class="section-title">About Me</h2>
+            <p class="section-subtitle">A quick look at my background</p>
+          </header>
+
+          <div class="about-grid">
+            <aside class="about-image-wrap" aria-label="Profile snapshot">
+              <div
+                class="about-avatar"
+                role="img"
+                aria-label="Ahmed Raza profile picture"
+              >
+                <span class="avatar-initials">AR</span>
+              </div>
+              <div class="about-badges">
+                <span class="badge">Frontend</span>
+                <span class="badge">UI Systems</span>
+                <span class="badge">Accessibility</span>
+              </div>
+            </aside>
+
+            <div class="about-content">
+              <h3 class="about-name">Ahmed Raza</h3>
+              <p class="about-role">
+                Full Stack Developer based in Hyderabad, Pakistan
+              </p>
+              <p class="about-bio">
+                I'm Ahmed — a developer who likes turning rough ideas into
+                clean, usable interfaces. I care about structure, clarity, and
+                visual consistency, especially when a project has to work well
+                for real people and real deadlines.
+              </p>
+              <p class="about-bio">
+                I work with HTML, CSS, and JavaScript to build responsive
+                layouts, reusable components, and smooth interactions. My goal
+                is to ship interfaces that are simple to use and easy to
+                maintain.
+              </p>
+
+              <ul class="about-details" aria-label="Personal details">
+                <li>
+                  <span class="detail-label">Location</span>
+                  <span class="detail-value">Hyderabad, Pakistan</span>
+                </li>
+                <li>
+                  <span class="detail-label">Email</span>
+                  <span class="detail-value"
+                    >ahmedrazaofficial05@gmail.com</span
+                  >
+                </li>
+                <li>
+                  <span class="detail-label">Status</span>
+                  <span class="detail-value available"
+                    >&#9679; Available for Projects</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section
+        id="projects"
+        class="projects-section"
+        aria-labelledby="projects-heading"
+      >
+        <div class="section-container">
+          <header class="section-header">
+            <h2 id="projects-heading" class="section-title">Selected Work</h2>
+            <p class="section-subtitle">A few sample projects and concepts</p>
+          </header>
+
+          <div
+            class="projects-filter"
+            role="group"
+            aria-label="Filter projects by category"
+          >
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="frontend">Frontend</button>
+            <button class="filter-btn" data-filter="fullstack">
+              Full Stack
+            </button>
+            <button class="filter-btn" data-filter="ui">UI / UX</button>
+          </div>
+
+          <div class="projects-grid" id="projectsGrid">
+            <article class="project-card" data-category="frontend">
+              <div
+                class="project-image project-image--mocha"
+                aria-hidden="true"
+              >
+                <span class="project-number">01</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags">
+                  <span class="tag">HTML5</span>
+                  <span class="tag">CSS3</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+                <h3 class="project-title">Personal Portfolio Studio</h3>
+                <p class="project-description">
+                  A clean portfolio experience with strong hierarchy, adaptive
+                  sections, and lightweight interactions built for a clear first
+                  impression.
+                </p>
+                <div class="project-links">
+                  <a
+                    href="#"
+                    class="project-link"
+                    aria-label="Live demo — Responsive Portfolio"
+                    >Live Demo</a
+                  >
+                  <a
+                    href="#"
+                    class="project-link project-link-ghost"
+                    aria-label="Source code — Responsive Portfolio"
+                    >Source Code</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="ui">
+              <div class="project-image project-image--blue" aria-hidden="true">
+                <span class="project-number">02</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags">
+                  <span class="tag">CSS Grid</span>
+                  <span class="tag">Flexbox</span>
+                  <span class="tag">Design</span>
+                </div>
+                <h3 class="project-title">Brand UI Kit</h3>
+                <p class="project-description">
+                  A compact design system covering buttons, cards, form fields,
+                  and navigation states for consistent product development.
+                </p>
+                <div class="project-links">
+                  <a
+                    href="#"
+                    class="project-link"
+                    aria-label="Live demo — UI Component Library"
+                    >Live Demo</a
+                  >
+                  <a
+                    href="#"
+                    class="project-link project-link-ghost"
+                    aria-label="Source code — UI Component Library"
+                    >Source Code</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="fullstack">
+              <div class="project-image project-image--dark" aria-hidden="true">
+                <span class="project-number">03</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags">
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">REST API</span>
+                  <span class="tag">Async</span>
+                </div>
+                <h3 class="project-title">Insights Dashboard</h3>
+                <p class="project-description">
+                  A data-focused dashboard concept with summary cards, trends,
+                  and polished information layouts designed for quick scanning.
+                </p>
+                <div class="project-links">
+                  <a
+                    href="#"
+                    class="project-link"
+                    aria-label="Live demo — Weather Dashboard"
+                    >Live Demo</a
+                  >
+                  <a
+                    href="#"
+                    class="project-link project-link-ghost"
+                    aria-label="Source code — Weather Dashboard"
+                    >Source Code</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="frontend">
+              <div class="project-image project-image--warm" aria-hidden="true">
+                <span class="project-number">04</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags">
+                  <span class="tag">HTML5</span>
+                  <span class="tag">CSS Animation</span>
+                </div>
+                <h3 class="project-title">Launch Landing Page</h3>
+                <p class="project-description">
+                  A high-conversion landing page concept with bold messaging,
+                  feature highlights, and a strong call-to-action layout.
+                </p>
+                <div class="project-links">
+                  <a
+                    href="#"
+                    class="project-link"
+                    aria-label="Live demo — SaaS Landing Page"
+                    >Live Demo</a
+                  >
+                  <a
+                    href="#"
+                    class="project-link project-link-ghost"
+                    aria-label="Source code — SaaS Landing Page"
+                    >Source Code</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="fullstack">
+              <div class="project-image project-image--teal" aria-hidden="true">
+                <span class="project-number">05</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags">
+                  <span class="tag">Node.js</span>
+                  <span class="tag">Express</span>
+                  <span class="tag">CRUD</span>
+                </div>
+                <h3 class="project-title">Task Planner App</h3>
+                <p class="project-description">
+                  A practical planning app concept that keeps task creation,
+                  status tracking, and organization simple on desktop and
+                  mobile.
+                </p>
+                <div class="project-links">
+                  <a
+                    href="#"
+                    class="project-link"
+                    aria-label="Live demo — Task Manager App"
+                    >Live Demo</a
+                  >
+                  <a
+                    href="#"
+                    class="project-link project-link-ghost"
+                    aria-label="Source code — Task Manager App"
+                    >Source Code</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="ui">
+              <div class="project-image project-image--sand" aria-hidden="true">
+                <span class="project-number">06</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags">
+                  <span class="tag">UI Design</span>
+                  <span class="tag">Figma</span>
+                  <span class="tag">Prototype</span>
+                </div>
+                <h3 class="project-title">Storefront Experience</h3>
+                <p class="project-description">
+                  A storefront interface with product cards, category browsing,
+                  and checkout-ready sections focused on clarity and trust.
+                </p>
+                <div class="project-links">
+                  <a
+                    href="#"
+                    class="project-link"
+                    aria-label="Live demo — E-Commerce UI"
+                    >Live Demo</a
+                  >
+                  <a
+                    href="#"
+                    class="project-link project-link-ghost"
+                    aria-label="Source code — E-Commerce UI"
+                    >Source Code</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section
+        id="skills"
+        class="skills-section"
+        aria-labelledby="skills-heading"
+      >
+        <div class="section-container">
+          <header class="section-header">
+            <h2 id="skills-heading" class="section-title">
+              Skills &amp; Strengths
+            </h2>
+            <p class="section-subtitle">What I bring to a build</p>
+          </header>
+
+          <div class="skills-grid">
+            <article class="skill-category">
+              <h3 class="skill-category-title">Interface Craft</h3>
+              <ul class="skill-list" aria-label="Frontend skills">
+                <li class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name"
+                      >HTML5 &amp; Semantic Structure</span
+                    >
+                    <span class="skill-percent">92%</span>
+                  </div>
+                  <div
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="92"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="HTML5 proficiency: 92%"
+                  >
+                    <div class="skill-fill" style="--skill-width: 92%"></div>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">CSS3 · Layout Systems</span>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                  <div
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="90"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="CSS3 proficiency: 90%"
+                  >
+                    <div class="skill-fill" style="--skill-width: 90%"></div>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">JavaScript Interactions</span>
+                    <span class="skill-percent">78%</span>
+                  </div>
+                  <div
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="78"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="JavaScript proficiency: 78%"
+                  >
+                    <div class="skill-fill" style="--skill-width: 78%"></div>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">Responsive Design</span>
+                    <span class="skill-percent">91%</span>
+                  </div>
+                  <div
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="91"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="Responsive Design proficiency: 91%"
+                  >
+                    <div class="skill-fill" style="--skill-width: 91%"></div>
+                  </div>
+                </li>
+              </ul>
+            </article>
+
+            <article class="skill-category">
+              <h3 class="skill-category-title">Product Logic</h3>
+              <ul class="skill-list" aria-label="Backend skills">
+                <li class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">JavaScript Problem Solving</span>
+                    <span class="skill-percent">80%</span>
+                  </div>
+                  <div
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="80"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="JavaScript problem solving proficiency: 80%"
+                  >
+                    <div class="skill-fill" style="--skill-width: 80%"></div>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">API Consumption</span>
+                    <span class="skill-percent">74%</span>
+                  </div>
+                  <div
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="74"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="API consumption proficiency: 74%"
+                  >
+                    <div class="skill-fill" style="--skill-width: 74%"></div>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">Component Reuse</span>
+                    <span class="skill-percent">82%</span>
+                  </div>
+                  <div
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="82"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="Component reuse proficiency: 82%"
+                  >
+                    <div class="skill-fill" style="--skill-width: 82%"></div>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">Responsive Debugging</span>
+                    <span class="skill-percent">76%</span>
+                  </div>
+                  <div
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="76"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="Responsive debugging proficiency: 76%"
+                  >
+                    <div class="skill-fill" style="--skill-width: 76%"></div>
+                  </div>
+                </li>
+              </ul>
+            </article>
+
+            <article class="skill-category">
+              <h3 class="skill-category-title">Tools &amp; Workflow</h3>
+              <ul class="skill-list" aria-label="Tools and design skills">
+                <li class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">Git &amp; GitHub</span>
+                    <span class="skill-percent">84%</span>
+                  </div>
+                  <div
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="84"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="Git proficiency: 84%"
+                  >
+                    <div class="skill-fill" style="--skill-width: 84%"></div>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">Figma</span>
+                    <span class="skill-percent">78%</span>
+                  </div>
+                  <div
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="78"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="Figma proficiency: 78%"
+                  >
+                    <div class="skill-fill" style="--skill-width: 78%"></div>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">Accessibility (WCAG)</span>
+                    <span class="skill-percent">86%</span>
+                  </div>
+                  <div
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="86"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="WCAG proficiency: 86%"
+                  >
+                    <div class="skill-fill" style="--skill-width: 86%"></div>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-info">
+                    <span class="skill-name">VS Code &amp; DevTools</span>
+                    <span class="skill-percent">89%</span>
+                  </div>
+                  <div
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="89"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="VS Code proficiency: 89%"
+                  >
+                    <div class="skill-fill" style="--skill-width: 89%"></div>
+                  </div>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section
+        id="contact"
+        class="contact-section"
+        aria-labelledby="contact-heading"
+      >
+        <div class="section-container">
+          <header class="section-header">
+            <h2 id="contact-heading" class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">
+              Open to freelance and collaboration work
+            </p>
+          </header>
+
+          <div class="contact-grid">
+            <aside class="contact-info" aria-label="Contact details">
+              <h3 class="contact-info-title">Let's Connect</h3>
+              <p class="contact-info-text">
+                If you need a portfolio, landing page, UI refresh, or a clean
+                frontend build, I’m open to collaboration. Share the idea and
+                I’ll help shape it into something practical and polished.
+              </p>
+
+              <ul class="contact-details" aria-label="Contact details">
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">&#9993;</span>
+                  <a
+                    href="mailto:ahmedrazaofficial05@gmail.com"
+                    class="contact-link"
+                    >ahmedrazaofficial05@gmail.com</a
+                  >
+                </li>
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">&#128205;</span>
+                  <span>Hyderabad, Pakistan</span>
+                </li>
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">&#128187;</span>
+                  <a
+                    href="https://github.com/ahmedraza032"
+                    class="contact-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >github.com/ahmedraza032</a
+                  >
+                </li>
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">&#128101;</span>
+                  <a
+                    href="https://www.linkedin.com/in/ahmed-raza-363a3239b/"
+                    class="contact-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >linkedin.com/in/ahmed-raza-363a3239b/</a
+                  >
+                </li>
+              </ul>
+            </aside>
+
+            <form
+              class="contact-form"
+              id="contactForm"
+              novalidate
+              aria-label="Send me a message"
+            >
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" class="form-label"
+                    >Full Name
+                    <span class="required" aria-hidden="true">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="form-input"
+                    placeholder="Your full name"
+                    required
+                    autocomplete="name"
+                    aria-required="true"
+                    aria-describedby="nameError"
+                  />
+                  <span
+                    class="form-error"
+                    id="nameError"
+                    role="alert"
+                    aria-live="polite"
+                  ></span>
+                </div>
+                <div class="form-group">
+                  <label for="email" class="form-label"
+                    >Email Address
+                    <span class="required" aria-hidden="true">*</span></label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-input"
+                    placeholder="your@email.com"
+                    required
+                    autocomplete="email"
+                    aria-required="true"
+                    aria-describedby="emailError"
+                  />
+                  <span
+                    class="form-error"
+                    id="emailError"
+                    role="alert"
+                    aria-live="polite"
+                  ></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  class="form-input"
+                  placeholder="What's this about?"
+                  autocomplete="off"
+                />
+              </div>
+              <div class="form-group">
+                <label for="message" class="form-label"
+                  >Message
+                  <span class="required" aria-hidden="true">*</span></label
+                >
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-textarea"
+                  rows="5"
+                  placeholder="Tell me about your project or idea..."
+                  required
+                  aria-required="true"
+                  aria-describedby="messageError"
+                ></textarea>
+                <span
+                  class="form-error"
+                  id="messageError"
+                  role="alert"
+                  aria-live="polite"
+                ></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                Send Message &#8594;
+              </button>
+              <p
+                class="form-success"
+                id="formSuccess"
+                role="status"
+                aria-live="polite"
+                hidden
+              >
+                &#10003; Message sent! I'll get back to you shortly.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a
+              href="#hero"
+              class="footer-logo"
+              aria-label="Back to top — Ahmed Raza"
+            >
+              <span class="logo-icon" aria-hidden="true">&lt;/&gt;</span>
+              <span>Ahmed<span class="accent">Raza</span></span>
+            </a>
+            <p class="footer-tagline">
+              Designing thoughtful web experiences with clarity, speed, and
+              care.
+            </p>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <h4 class="footer-nav-title">Quick Links</h4>
+            <ul class="footer-nav-list" role="list">
+              <li><a href="#about" class="footer-link">About</a></li>
+              <li><a href="#projects" class="footer-link">Projects</a></li>
+              <li><a href="#skills" class="footer-link">Skills</a></li>
+              <li><a href="#contact" class="footer-link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer-social">
+            <h4 class="footer-nav-title">Connect</h4>
+            <ul class="social-list" role="list" aria-label="Social media links">
+              <li>
+                <a
+                  href="https://github.com/ahmedraza032"
+                  class="social-link"
+                  aria-label="Ahmed Raza on GitHub"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/ahmed-raza-363a3239b/"
+                  class="social-link"
+                  aria-label="Ahmed Raza on LinkedIn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >LinkedIn</a
+                >
+              </li>
+              <li>
+                <a
+                  href="mailto:ahmedrazaofficial05@gmail.com"
+                  class="social-link"
+                  aria-label="Email Ahmed Raza"
+                  >Email</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copyright">
+            &copy; 2026 Ahmed Raza. All rights reserved.
+          </p>
+          <p class="footer-credit">Built with HTML · CSS · JS</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button
+      class="back-to-top"
+      id="backToTop"
+      aria-label="Scroll back to top"
+      hidden
+    >
+      <span aria-hidden="true">&#8593;</span>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
